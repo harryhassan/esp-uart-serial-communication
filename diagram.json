@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "Hassan Ali",
+  "editor": "wokwi",
+  "serialMonitor": {
+  "baudRate": 115200
+},
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 0.3, "left": 138.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:5V", "dht1:VCC", "red", [ "h-23.81", "v19.2", "h172.8", "v-105.6" ] ],
+    [ "esp:GND.2", "dht1:GND", "black", [ "v0", "h24.04", "v105.6", "h57.6" ] ],
+    [ "esp:4", "dht1:SDA", "green", [ "h62.44" ] ]
+  ],
+  "dependencies": {}
+}
